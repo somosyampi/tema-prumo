@@ -1,6 +1,6 @@
 {
   "name": "Prumo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -55,7 +55,8 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Primeira versão do tema, para catálogos grandes e técnicos, com busca em destaque, mega menu, preço por quantidade, ficha técnica e landing pages."
+      "Títulos e rótulos com mais espaço entre as linhas: os acentos e a cedilha das maiúsculas não encostam mais na linha de cima nem na de baixo",
+      "Capturas do catálogo refeitas com a entrelinha nova"
     ],
     "demo": "https://tema-prumo.yampi-store.com",
     "images": [
