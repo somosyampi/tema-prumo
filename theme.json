@@ -1,6 +1,6 @@
 {
   "name": "Prumo",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "model": 2,
   "hosts": {
     "frame": [
@@ -55,7 +55,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Todas as seções aparecem com ícone na lista do editor: algumas ficavam sem ele"
+      "Capturas do catálogo refeitas com o novo nome da loja de demonstração"
     ],
     "demo": "https://tema-prumo.yampi-store.com",
     "images": [
