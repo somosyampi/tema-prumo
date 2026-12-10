@@ -5440,7 +5440,9 @@ button.gallery-main:enabled {
   }
 }
 
+/* Relativo: o .sr-only do preço, absoluto, escaparia da rolagem e alargaria a página no celular. */
 .table-scroll {
+  position: relative;
   overflow-x: auto;
   border-top: 2px solid var(--fg);
 }
