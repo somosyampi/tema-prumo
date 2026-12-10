@@ -1,6 +1,6 @@
 {
   "name": "Barra de compra fixa",
-  "icon": "card",
+  "icon": "cart",
   "pages": [
     "landing"
   ],

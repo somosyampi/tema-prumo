@@ -1,6 +1,6 @@
 {
   "name": "Perguntas técnicas",
-  "icon": "question",
+  "icon": "comment",
   "pages": [
     "landing",
     "product",
