@@ -410,7 +410,6 @@ img.example {
   padding-block: calc(var(--section) * 1.5);
 }
 
-.block[data-scheme='bg'] + yampi-section > .block[data-scheme='bg'],
 yampi-section:has(> .block[data-scheme='bg']) + yampi-section > .block[data-scheme='bg'] {
   padding-top: calc(var(--section) * 0.35);
 }
@@ -1356,11 +1355,6 @@ body:has(main > yampi-section:first-of-type > .hero[data-style='wide']) .site-he
   }
 }
 
-.hero {
-  position: relative;
-  overflow: hidden;
-}
-
 .hero-plumb {
   position: absolute;
   top: 0;
@@ -1413,6 +1407,9 @@ body:has(main > yampi-section:first-of-type > .hero[data-style='wide']) .site-he
 
 .hero {
   --hero-h: clamp(360px, 32vw, 460px);
+
+  position: relative;
+  overflow: hidden;
 }
 
 .hero[data-height='s'] {
@@ -1988,6 +1985,7 @@ a.hero-tile:hover .hero-tile-go {
 }
 
 .dept-photo[data-empty] {
+  aspect-ratio: 2 / 1;
   background:
     linear-gradient(color-mix(in srgb, var(--fg) 7%, transparent) 1px, transparent 1px) 0 0 / 20px 20px,
     linear-gradient(90deg, color-mix(in srgb, var(--fg) 7%, transparent) 1px, transparent 1px) 0 0 / 20px 20px,
@@ -1998,10 +1996,6 @@ a.hero-tile:hover .hero-tile-go {
   width: 56px;
   height: 56px;
   stroke-width: 1.2;
-}
-
-.dept-photo[data-empty] {
-  aspect-ratio: 2 / 1;
 }
 
 .dept-grid[data-style='cards'] .dept-name {
@@ -3180,10 +3174,6 @@ a.brand-tile:hover {
   }
 }
 
-.ranking [data-layout] > .products + .products {
-  margin-top: 0;
-}
-
 .banner-grid {
   display: grid;
   gap: 10px;
@@ -3305,10 +3295,6 @@ a.brand-tile:hover {
 
 .rich-text-body[data-width='wide'] {
   max-width: var(--max);
-}
-
-.block[data-pad] .rich-text-body:has(+ *) {
-  margin-bottom: 0;
 }
 
 .intro[data-align='center'] ~ *,
@@ -3587,7 +3573,8 @@ a.brand-tile:hover {
   rotate: 180deg;
 }
 
-.filters-count {
+.filters-count,
+.filter-count {
   min-width: 20px;
   height: 20px;
   border-radius: 10px;
@@ -3649,17 +3636,6 @@ a.brand-tile:hover {
 .sort-toggle .icon {
   width: 16px;
   height: 16px;
-}
-
-.filter-count {
-  min-width: 20px;
-  height: 20px;
-  border-radius: 10px;
-  background: var(--c-accent);
-  color: var(--c-on-accent);
-  font-size: 12px;
-  line-height: 20px;
-  text-align: center;
 }
 
 .listing-range {
@@ -4985,6 +4961,8 @@ button.gallery-main:enabled {
   .pdp[data-gallery='grid'] .gallery-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    grid-column: 1;
+    grid-row: 1 / span 2;
     gap: 8px;
   }
 
@@ -5015,11 +4993,6 @@ button.gallery-main:enabled {
     width: 0;
     height: 0;
     overflow: hidden;
-  }
-
-  .pdp[data-gallery='grid'] .gallery-grid {
-    grid-column: 1;
-    grid-row: 1 / span 2;
   }
 
   .pdp[data-layout='three'] .pdp-grid {
@@ -5098,13 +5071,15 @@ button.gallery-main:enabled {
   margin-top: clamp(32px, 4vw, 56px);
 }
 
-.info-tabs {
+.info-tabs,
+.tabs {
   display: flex;
   flex-wrap: wrap;
   border-top: 2px solid var(--fg);
 }
 
-.info-tabs > label {
+.info-tabs > label,
+.tabs > label {
   padding: 14px 18px;
   color: var(--fg-2);
   font: 700 14px / 1 var(--body);
@@ -5113,21 +5088,25 @@ button.gallery-main:enabled {
   cursor: pointer;
 }
 
-.info-tabs > label:hover {
+.info-tabs > label:hover,
+.tabs > label:hover {
   color: var(--fg);
 }
 
-.info-tabs > input:checked + label {
+.info-tabs > input:checked + label,
+.tabs > input:checked + label {
   background: var(--fg);
   color: var(--c-accent-ink);
 }
 
-.info-tabs > input:focus-visible + label {
+.info-tabs > input:focus-visible + label,
+.tabs > input:focus-visible + label {
   outline: 2px solid var(--fg);
   outline-offset: -4px;
 }
 
-.info-tabs > section {
+.info-tabs > section,
+.tabs > section {
   display: none;
   flex-basis: 100%;
   order: 1;
@@ -5739,41 +5718,9 @@ button.gallery-main:enabled {
   background: var(--tint);
 }
 
-.tabs {
-  display: flex;
-  flex-wrap: wrap;
-  border-top: 2px solid var(--fg);
-}
-
-.tabs > label {
-  padding: 14px 18px;
-  color: var(--fg-2);
-  font: 700 14px / 1 var(--body);
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  cursor: pointer;
-}
-
 .tabs > label span {
   margin-left: 4px;
   font-family: var(--mono);
-}
-
-.tabs > input:checked + label {
-  background: var(--fg);
-  color: var(--c-accent-ink);
-}
-
-.tabs > input:focus-visible + label {
-  outline: 2px solid var(--fg);
-  outline-offset: -4px;
-}
-
-.tabs > section {
-  display: none;
-  flex-basis: 100%;
-  order: 1;
-  padding-top: 24px;
 }
 
 .tabs > section > h2 {
