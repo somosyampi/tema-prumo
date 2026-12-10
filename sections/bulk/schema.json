@@ -1,0 +1,153 @@
+{
+  "name": "Compra em quantidade",
+  "icon": "box",
+  "pages": [
+    "home",
+    "page",
+    "listing",
+    "landing"
+  ],
+  "manual": "As faixas e os textos desta seção são escritos por você. Confira se batem com o desconto por quantidade cadastrado nos produtos: informação falsa pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Compra em volume"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Compre em quantidade e economize"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Nos produtos com preço por quantidade, a tabela na página mostra o valor de cada faixa, e o desconto entra sozinho no carrinho."
+    },
+    {
+      "id": "steps",
+      "type": "list",
+      "label": "Faixas ou passos",
+      "max": 4,
+      "fields": [
+        {
+          "id": "value",
+          "type": "text",
+          "label": "Quantidade ou número"
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "value": "1",
+          "label": "Escolha o produto e veja a tabela de preço por quantidade"
+        },
+        {
+          "value": "2",
+          "label": "Informe quantas unidades você precisa"
+        },
+        {
+          "value": "3",
+          "label": "O desconto da faixa entra no carrinho"
+        }
+      ]
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "default": "Ver produtos"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão"
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Produtos com preço por quantidade",
+      "products": 4
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "accent",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

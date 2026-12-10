@@ -1,0 +1,32 @@
+{
+  "sections": [
+    {
+      "id": "main",
+      "type": "product-main"
+    },
+    {
+      "id": "variacoes",
+      "type": "product-variants"
+    },
+    {
+      "id": "ficha",
+      "type": "product-specs"
+    },
+    {
+      "id": "downloads",
+      "type": "product-downloads"
+    },
+    {
+      "id": "combos",
+      "type": "product-combos"
+    },
+    {
+      "id": "feedback",
+      "type": "product-feedback"
+    },
+    {
+      "id": "related",
+      "type": "product-related"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "name": "Tabela de preço por quantidade",
+  "icon": "tag",
+  "pages": [
+    "landing",
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Preço por quantidade"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Quanto mais você leva, menos paga por unidade"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "O desconto da faixa entra sozinho no carrinho."
+    },
+    {
+      "id": "button",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Conteúdo",
+      "default": "Comprar agora"
+    },
+    {
+      "id": "total",
+      "type": "boolean",
+      "label": "Coluna do total",
+      "default": true
+    },
+    {
+      "id": "best",
+      "type": "boolean",
+      "label": "Destacar a maior economia",
+      "default": true
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "bg",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "question",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Dúvidas"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Perguntas frequentes"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Não achou a sua dúvida? Fale com o nosso atendimento."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "max": 20,
+      "fields": [
+        {
+          "id": "question",
+          "type": "text",
+          "label": "Pergunta"
+        },
+        {
+          "id": "answer",
+          "type": "richtext",
+          "label": "Resposta"
+        }
+      ],
+      "default": [
+        {
+          "question": "Como vejo o prazo e o valor do frete?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "No carrinho e no checkout, com o seu CEP, antes de você pagar."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Posso comprar com CNPJ?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Sim. Informe os dados da empresa no checkout para a nota sair no nome dela."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Como funciona o preço por quantidade?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Quando o produto tem preço por quantidade, a tabela na página mostra o valor de cada faixa. O desconto entra sozinho no carrinho."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Quais são as formas de pagamento?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "As aceitas pela loja aparecem no rodapé e no checkout, com as parcelas de cada uma."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "default": "side",
+      "options": [
+        {
+          "value": "side",
+          "label": "Título ao lado"
+        },
+        {
+          "value": "stacked",
+          "label": "Título em cima"
+        }
+      ],
+      "group": "Layout",
+      "display": "buttons"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "bg",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "name": "Imagem com texto",
+  "icon": "text-banners",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Imagem",
+      "max": 1
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Conte o que a sua loja resolve"
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Fale do que faz a sua loja ser a escolha certa: a variedade, o atendimento técnico, a entrega, as marcas que você trabalha."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Imagem à direita",
+      "default": false,
+      "group": "Layout"
+    },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Formato da imagem",
+      "default": "landscape",
+      "options": [
+        {
+          "value": "landscape",
+          "label": "Paisagem"
+        },
+        {
+          "value": "square",
+          "label": "Quadrada"
+        },
+        {
+          "value": "portrait",
+          "label": "Retrato"
+        }
+      ],
+      "group": "Layout",
+      "display": "buttons"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "bg",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

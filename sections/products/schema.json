@@ -1,0 +1,151 @@
+{
+  "name": "Produtos escolhidos",
+  "icon": "shirts-plus",
+  "pages": [
+    "home",
+    "page",
+    "listing",
+    "product",
+    "search",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Escolhidos para você"
+    },
+    {
+      "id": "products",
+      "type": "products",
+      "label": "Produtos",
+      "max": 12
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "default": "grid",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Grade"
+        },
+        {
+          "value": "rail",
+          "label": "Carrossel"
+        }
+      ],
+      "group": "Layout",
+      "display": "buttons"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "default": 5,
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "group": "Layout"
+    },
+    {
+      "id": "columns_mobile",
+      "type": "number",
+      "label": "Produtos por linha no celular",
+      "default": 2,
+      "min": 1,
+      "max": 2,
+      "step": 1,
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "bg",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

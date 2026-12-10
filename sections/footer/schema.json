@@ -1,0 +1,152 @@
+{
+  "name": "Rodapé",
+  "icon": "footer",
+  "pages": [],
+  "groups": [
+    "footer"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "logo",
+      "type": "boolean",
+      "label": "Logo da loja",
+      "default": true,
+      "group": "Marca"
+    },
+    {
+      "id": "description",
+      "type": "boolean",
+      "label": "Descrição da loja",
+      "default": true,
+      "group": "Marca"
+    },
+    {
+      "id": "company",
+      "type": "boolean",
+      "label": "Razão social, CNPJ e endereço",
+      "default": true,
+      "group": "Marca"
+    },
+    {
+      "id": "help_title",
+      "type": "text",
+      "label": "Título da faixa de ajuda",
+      "group": "Faixa de ajuda",
+      "default": "Precisa de ajuda para escolher?",
+      "help": "Aparece no estilo com faixa de ajuda."
+    },
+    {
+      "id": "help_text",
+      "type": "text",
+      "label": "Texto da faixa",
+      "group": "Faixa de ajuda",
+      "default": "Fale com o nosso time antes de comprar: a gente indica o produto certo para o seu uso."
+    },
+    {
+      "id": "categories",
+      "type": "boolean",
+      "label": "Coluna de departamentos",
+      "default": true,
+      "group": "Colunas"
+    },
+    {
+      "id": "categories_title",
+      "type": "text",
+      "label": "Título dos departamentos",
+      "group": "Colunas",
+      "default": "Departamentos"
+    },
+    {
+      "id": "pages_title",
+      "type": "text",
+      "label": "Título do atendimento",
+      "group": "Colunas",
+      "default": "Atendimento"
+    },
+    {
+      "id": "contact_title",
+      "type": "text",
+      "label": "Título do contato",
+      "group": "Colunas",
+      "default": "Fale com a gente"
+    },
+    {
+      "id": "hours",
+      "type": "textarea",
+      "label": "Horário de atendimento",
+      "group": "Colunas",
+      "placeholder": "Segunda a sexta, das 8h às 18h"
+    },
+    {
+      "id": "whatsapp",
+      "type": "boolean",
+      "label": "WhatsApp",
+      "default": true,
+      "group": "Contato"
+    },
+    {
+      "id": "phone",
+      "type": "boolean",
+      "label": "Telefone",
+      "default": true,
+      "group": "Contato"
+    },
+    {
+      "id": "email",
+      "type": "boolean",
+      "label": "E-mail",
+      "default": true,
+      "group": "Contato"
+    },
+    {
+      "id": "instagram",
+      "type": "boolean",
+      "label": "Instagram",
+      "default": true,
+      "group": "Redes sociais"
+    },
+    {
+      "id": "facebook",
+      "type": "boolean",
+      "label": "Facebook",
+      "default": true,
+      "group": "Redes sociais"
+    },
+    {
+      "id": "youtube",
+      "type": "boolean",
+      "label": "YouTube",
+      "default": true,
+      "group": "Redes sociais"
+    },
+    {
+      "id": "tiktok",
+      "type": "boolean",
+      "label": "TikTok",
+      "default": true,
+      "group": "Redes sociais"
+    },
+    {
+      "id": "pinterest",
+      "type": "boolean",
+      "label": "Pinterest",
+      "default": true,
+      "group": "Redes sociais"
+    },
+    {
+      "id": "twitter",
+      "type": "boolean",
+      "label": "X (Twitter)",
+      "default": true,
+      "group": "Redes sociais"
+    },
+    {
+      "id": "payments",
+      "type": "boolean",
+      "label": "Formas de pagamento",
+      "default": true,
+      "group": "Rodapé"
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "name": "Para empresas",
+  "icon": "tools",
+  "pages": [
+    "home",
+    "page",
+    "listing",
+    "product",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Para empresas e profissionais"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Atendimento de quem compra para a obra e para a empresa"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Orçamentos, compras em volume e ajuda técnica para escolher o produto certo."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Benefícios",
+      "max": 6,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Pedido / Caixa",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca e devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "invoice",
+              "label": "Nota fiscal",
+              "image": "/icons/invoice.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "headset",
+              "label": "Atendimento",
+              "image": "/icons/headset.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Conversa / WhatsApp",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "building",
+              "label": "Empresa / CNPJ",
+              "image": "/icons/building.svg"
+            },
+            {
+              "value": "factory",
+              "label": "Indústria",
+              "image": "/icons/factory.svg"
+            },
+            {
+              "value": "stack",
+              "label": "Compra em volume",
+              "image": "/icons/stack.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "calendar",
+              "label": "Agenda",
+              "image": "/icons/calendar.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Qualidade",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "star",
+              "label": "Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "check",
+              "label": "Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "doc",
+              "label": "Ficha técnica",
+              "image": "/icons/doc.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "wrench",
+              "label": "Assistência técnica",
+              "image": "/icons/wrench.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medida",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "info",
+              "label": "Informação",
+              "image": "/icons/info.svg"
+            }
+          ],
+          "display": "images",
+          "default": "check"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "invoice",
+          "title": "Nota fiscal",
+          "text": "Emitida em todas as compras, para pessoa física ou jurídica."
+        },
+        {
+          "icon": "truck",
+          "title": "Entrega na obra",
+          "text": "Combine o endereço de entrega com o nosso time."
+        },
+        {
+          "icon": "headset",
+          "title": "Atendimento técnico",
+          "text": "Tire dúvidas de especificação antes de comprar."
+        },
+        {
+          "icon": "stack",
+          "title": "Compra em volume",
+          "text": "Preço por quantidade nos produtos participantes."
+        }
+      ]
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "default": "Falar com um vendedor"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão",
+      "help": "Vazio, leva ao WhatsApp ou ao telefone da loja."
+    },
+    {
+      "id": "company",
+      "type": "boolean",
+      "label": "Razão social e CNPJ da loja",
+      "default": true,
+      "group": "Botão"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "default": "split",
+      "options": [
+        {
+          "value": "split",
+          "label": "Chamada ao lado"
+        },
+        {
+          "value": "row",
+          "label": "Benefícios em linha"
+        }
+      ],
+      "group": "Layout",
+      "display": "buttons"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "contrast",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

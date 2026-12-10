@@ -1,0 +1,136 @@
+{
+  "sections": [
+    {
+      "id": "countdown",
+      "type": "kit-countdown",
+      "settings": {
+        "title": "Condição especial termina em"
+      }
+    },
+    {
+      "id": "offer",
+      "type": "kit-offer"
+    },
+    {
+      "id": "guarantees",
+      "type": "kit-guarantees",
+      "settings": {
+        "items": [
+          {
+            "icon": "lock",
+            "title": "Compra segura",
+            "text": "Pagamento protegido do começo ao fim."
+          },
+          {
+            "icon": "card",
+            "title": "Parcelado no cartão",
+            "text": "As parcelas aparecem antes de você pagar."
+          },
+          {
+            "icon": "truck",
+            "title": "Entrega para obra e empresa",
+            "text": "Frete e prazo calculados com o seu CEP."
+          },
+          {
+            "icon": "chat",
+            "title": "Atendimento de verdade",
+            "text": "Tire dúvidas técnicas antes e depois da compra."
+          }
+        ]
+      }
+    },
+    {
+      "id": "precos",
+      "type": "price-table"
+    },
+    {
+      "id": "ficha-rapida",
+      "type": "spec-highlights"
+    },
+    {
+      "id": "comparativo",
+      "type": "compare"
+    },
+    {
+      "id": "story",
+      "type": "kit-story",
+      "settings": {
+        "title": "Feito para o trabalho pesado",
+        "text": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Conte para que serve o produto, em que tipo de obra ele rende mais e o que o diferencia. Uma foto do produto em uso ajuda quem compra a se ver usando."
+              }
+            ]
+          }
+        ],
+        "button": "Quero o meu"
+      }
+    },
+    {
+      "id": "empresas",
+      "type": "business-proof"
+    },
+    {
+      "id": "reviews",
+      "type": "kit-reviews"
+    },
+    {
+      "id": "perguntas",
+      "type": "tech-faq"
+    },
+    {
+      "id": "faq",
+      "type": "kit-faq",
+      "settings": {
+        "items": [
+          {
+            "question": "Como acompanho a entrega?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Assim que o pedido sai, você recebe o código de rastreio por e-mail."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Posso trocar se não servir?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Sim. Você tem 7 dias depois do recebimento para desistir da compra, como manda o Código de Defesa do Consumidor."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Como compro com CNPJ?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "No checkout, informe os dados da empresa para a nota fiscal sair no nome dela."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "barra",
+      "type": "buy-bar"
+    }
+  ]
+}

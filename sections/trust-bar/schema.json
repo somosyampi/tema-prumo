@@ -1,0 +1,291 @@
+{
+  "name": "Barra de benefícios",
+  "icon": "truck",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "groups": [
+    "header",
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Benefícios",
+      "max": 5,
+      "help": "{parcelas} e {pix} vêm das regras de pagamento da loja; sem a regra, o item não aparece.",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Pedido / Caixa",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca e devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "invoice",
+              "label": "Nota fiscal",
+              "image": "/icons/invoice.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "headset",
+              "label": "Atendimento",
+              "image": "/icons/headset.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Conversa / WhatsApp",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "building",
+              "label": "Empresa / CNPJ",
+              "image": "/icons/building.svg"
+            },
+            {
+              "value": "factory",
+              "label": "Indústria",
+              "image": "/icons/factory.svg"
+            },
+            {
+              "value": "stack",
+              "label": "Compra em volume",
+              "image": "/icons/stack.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "calendar",
+              "label": "Agenda",
+              "image": "/icons/calendar.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Qualidade",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "star",
+              "label": "Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "check",
+              "label": "Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "doc",
+              "label": "Ficha técnica",
+              "image": "/icons/doc.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "wrench",
+              "label": "Assistência técnica",
+              "image": "/icons/wrench.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medida",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "info",
+              "label": "Informação",
+              "image": "/icons/info.svg"
+            }
+          ],
+          "display": "images",
+          "default": "check"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [
+        {
+          "icon": "card",
+          "title": "Até {parcelas}x sem juros",
+          "text": "no cartão de crédito"
+        },
+        {
+          "icon": "pix",
+          "title": "{pix}% de desconto",
+          "text": "pagando no Pix"
+        },
+        {
+          "icon": "invoice",
+          "title": "Nota fiscal",
+          "text": "para pessoa física e empresa"
+        },
+        {
+          "icon": "truck",
+          "title": "Entrega para obra e empresa",
+          "text": "frete e prazo no carrinho"
+        },
+        {
+          "icon": "lock",
+          "title": "Compra segura",
+          "text": "pagamento protegido"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "default": "strip",
+      "options": [
+        {
+          "value": "strip",
+          "label": "Faixa com divisórias"
+        },
+        {
+          "value": "tiles",
+          "label": "Blocos"
+        }
+      ],
+      "group": "Layout",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "surface",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

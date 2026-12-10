@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "color_background",
+    "type": "color",
+    "label": "Fundo",
+    "group": "Cores",
+    "default": "#FFFFFF",
+    "css": "--c-bg"
+  },
+  {
+    "id": "color_surface",
+    "type": "color",
+    "label": "Superfície (faixas e painéis)",
+    "group": "Cores",
+    "default": "#EFEFEB",
+    "css": "--c-surface"
+  },
+  {
+    "id": "color_text",
+    "type": "color",
+    "label": "Texto",
+    "group": "Cores",
+    "default": "#161616",
+    "css": "--c-text"
+  },
+  {
+    "id": "color_muted",
+    "type": "color",
+    "label": "Texto secundário",
+    "group": "Cores",
+    "default": "#5C5C57",
+    "css": "--c-muted"
+  },
+  {
+    "id": "color_border",
+    "type": "color",
+    "label": "Linhas e bordas",
+    "group": "Cores",
+    "default": "#D7D7D1",
+    "css": "--c-border"
+  },
+  {
+    "id": "color_accent",
+    "type": "color",
+    "label": "Destaque",
+    "group": "Cores",
+    "default": "#FFC20E",
+    "css": "--c-accent"
+  },
+  {
+    "id": "color_on_accent",
+    "type": "color",
+    "label": "Texto sobre o destaque",
+    "group": "Cores",
+    "default": "#161616",
+    "css": "--c-on-accent"
+  },
+  {
+    "id": "color_accent_ink",
+    "type": "color",
+    "label": "Destaque sobre fundo escuro",
+    "group": "Cores",
+    "default": "#FFC20E",
+    "css": "--c-accent-ink"
+  },
+  {
+    "id": "color_sale",
+    "type": "color",
+    "label": "Selo de desconto",
+    "group": "Cores",
+    "default": "#D12A1F",
+    "css": "--c-sale"
+  },
+  {
+    "id": "color_sale_text",
+    "type": "color",
+    "label": "Texto do selo de desconto",
+    "group": "Cores",
+    "default": "#FFFFFF",
+    "css": "--c-sale-text"
+  },
+  {
+    "id": "color_save",
+    "type": "color",
+    "label": "Economia, Pix e estoque",
+    "group": "Cores",
+    "default": "#0B7A3B",
+    "css": "--c-save"
+  },
+  {
+    "id": "color_scheme",
+    "type": "select",
+    "label": "Controles do navegador",
+    "default": "light",
+    "options": [
+      {
+        "value": "light",
+        "label": "Claros"
+      },
+      {
+        "value": "dark",
+        "label": "Escuros"
+      }
+    ],
+    "group": "Cores",
+    "display": "buttons",
+    "css": "--color-scheme"
+  },
+  {
+    "id": "button_background",
+    "type": "color",
+    "label": "Fundo do botão principal",
+    "group": "Botões",
+    "default": "#FFC20E",
+    "css": "--c-button"
+  },
+  {
+    "id": "button_text",
+    "type": "color",
+    "label": "Texto do botão principal",
+    "group": "Botões",
+    "default": "#161616",
+    "css": "--c-button-text"
+  },
+  {
+    "id": "button_secondary",
+    "type": "color",
+    "label": "Botão secundário",
+    "group": "Botões",
+    "default": "#161616",
+    "css": "--c-button-2"
+  },
+  {
+    "id": "button_shape",
+    "type": "select",
+    "label": "Formato",
+    "default": "2px",
+    "options": [
+      {
+        "value": "0px",
+        "label": "Reto"
+      },
+      {
+        "value": "2px",
+        "label": "Quina viva"
+      },
+      {
+        "value": "6px",
+        "label": "Arredondado"
+      },
+      {
+        "value": "999px",
+        "label": "Pílula"
+      }
+    ],
+    "group": "Botões",
+    "display": "buttons",
+    "css": "--button-radius"
+  },
+  {
+    "id": "button_case",
+    "type": "select",
+    "label": "Letras",
+    "default": "uppercase",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normais"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "group": "Botões",
+    "display": "buttons",
+    "css": "--button-case"
+  },
+  {
+    "id": "header_style",
+    "type": "select",
+    "label": "Estilo",
+    "default": "tiers3",
+    "options": [
+      {
+        "value": "tiers3",
+        "label": "Três andares: atendimento, busca e departamentos",
+        "image": "/editor/cabecalho-tiers3.svg"
+      },
+      {
+        "value": "tiers2",
+        "label": "Dois andares: busca e departamentos",
+        "image": "/editor/cabecalho-tiers2.svg"
+      },
+      {
+        "value": "compact",
+        "label": "Compacto: tudo numa linha",
+        "image": "/editor/cabecalho-compact.svg"
+      }
+    ],
+    "group": "Cabeçalho e menu",
+    "display": "images"
+  },
+  {
+    "id": "header_sticky",
+    "type": "boolean",
+    "label": "Fixar no topo ao rolar",
+    "default": true,
+    "group": "Cabeçalho e menu"
+  },
+  {
+    "id": "header_transparent",
+    "type": "boolean",
+    "label": "Transparente sobre o banner largo",
+    "default": false,
+    "group": "Cabeçalho e menu",
+    "help": "Vale quando a página começa pelo banner principal no estilo largo."
+  },
+  {
+    "id": "menu_style",
+    "type": "select",
+    "label": "Todos os departamentos",
+    "default": "panel",
+    "options": [
+      {
+        "value": "panel",
+        "label": "Lista com painel ao lado"
+      },
+      {
+        "value": "columns",
+        "label": "Colunas com tudo à mostra"
+      }
+    ],
+    "group": "Cabeçalho e menu",
+    "display": "buttons"
+  },
+  {
+    "id": "header_background",
+    "type": "color",
+    "label": "Fundo do cabeçalho",
+    "group": "Cabeçalho e menu",
+    "default": "#161616",
+    "css": "--c-header"
+  },
+  {
+    "id": "header_text",
+    "type": "color",
+    "label": "Texto do cabeçalho",
+    "group": "Cabeçalho e menu",
+    "default": "#FFFFFF",
+    "css": "--c-header-text"
+  },
+  {
+    "id": "nav_background",
+    "type": "color",
+    "label": "Fundo da barra de departamentos",
+    "group": "Cabeçalho e menu",
+    "default": "#FFC20E",
+    "css": "--c-nav"
+  },
+  {
+    "id": "nav_text",
+    "type": "color",
+    "label": "Texto da barra de departamentos",
+    "group": "Cabeçalho e menu",
+    "default": "#161616",
+    "css": "--c-nav-text"
+  },
+  {
+    "id": "service_background",
+    "type": "color",
+    "label": "Fundo da barra de atendimento",
+    "group": "Cabeçalho e menu",
+    "default": "#2A2A27",
+    "css": "--c-service"
+  },
+  {
+    "id": "service_text",
+    "type": "color",
+    "label": "Texto da barra de atendimento",
+    "group": "Cabeçalho e menu",
+    "default": "#E6E6E0",
+    "css": "--c-service-text"
+  },
+  {
+    "id": "logo_width",
+    "type": "number",
+    "label": "Largura do logo (px)",
+    "default": 150,
+    "min": 60,
+    "max": 280,
+    "step": 5,
+    "group": "Cabeçalho e menu",
+    "css": "--logo-width"
+  },
+  {
+    "id": "logo_filter",
+    "type": "select",
+    "label": "Cor do logo",
+    "default": "none",
+    "options": [
+      {
+        "value": "none",
+        "label": "Original"
+      },
+      {
+        "value": "brightness(0) invert(1)",
+        "label": "Branco"
+      },
+      {
+        "value": "brightness(0)",
+        "label": "Preto"
+      }
+    ],
+    "group": "Cabeçalho e menu",
+    "css": "--logo-filter"
+  },
+  {
+    "id": "footer_style",
+    "type": "select",
+    "label": "Estilo",
+    "default": "columns",
+    "options": [
+      {
+        "value": "columns",
+        "label": "Colunas com contato",
+        "image": "/editor/rodape-columns.svg"
+      },
+      {
+        "value": "service",
+        "label": "Faixa de ajuda e colunas",
+        "image": "/editor/rodape-service.svg"
+      },
+      {
+        "value": "compact",
+        "label": "Compacto",
+        "image": "/editor/rodape-compact.svg"
+      }
+    ],
+    "group": "Rodapé",
+    "display": "images"
+  },
+  {
+    "id": "footer_background",
+    "type": "color",
+    "label": "Fundo do rodapé",
+    "group": "Rodapé",
+    "default": "#161616",
+    "css": "--c-footer"
+  },
+  {
+    "id": "footer_text",
+    "type": "color",
+    "label": "Texto do rodapé",
+    "group": "Rodapé",
+    "default": "#E6E6E0",
+    "css": "--c-footer-text"
+  },
+  {
+    "id": "footer_logo_filter",
+    "type": "select",
+    "label": "Cor do logo no rodapé",
+    "default": "brightness(0) invert(1)",
+    "options": [
+      {
+        "value": "none",
+        "label": "Original"
+      },
+      {
+        "value": "brightness(0) invert(1)",
+        "label": "Branco"
+      },
+      {
+        "value": "brightness(0)",
+        "label": "Preto"
+      }
+    ],
+    "group": "Rodapé",
+    "css": "--footer-logo-filter"
+  },
+  {
+    "id": "font_heading",
+    "type": "select",
+    "label": "Fonte dos títulos",
+    "default": "\"IBM Plex Sans Condensed\",\"IBM Plex Sans Condensed Fallback\"",
+    "options": [
+      {
+        "value": "\"IBM Plex Sans Condensed\",\"IBM Plex Sans Condensed Fallback\"",
+        "label": "IBM Plex Sans Condensed (estreita, de catálogo)"
+      },
+      {
+        "value": "\"IBM Plex Sans\",\"IBM Plex Sans Fallback\"",
+        "label": "IBM Plex Sans (larga e firme)"
+      },
+      {
+        "value": "\"IBM Plex Mono\",\"IBM Plex Mono Fallback\"",
+        "label": "IBM Plex Mono (técnica, de ficha)"
+      },
+      {
+        "value": "system-ui,-apple-system,\"Segoe UI\",Roboto",
+        "label": "Fonte do sistema"
+      }
+    ],
+    "group": "Tipografia",
+    "css": "--font-heading"
+  },
+  {
+    "id": "font_body",
+    "type": "select",
+    "label": "Fonte do texto",
+    "default": "\"IBM Plex Sans\",\"IBM Plex Sans Fallback\"",
+    "options": [
+      {
+        "value": "\"IBM Plex Sans\",\"IBM Plex Sans Fallback\"",
+        "label": "IBM Plex Sans"
+      },
+      {
+        "value": "\"IBM Plex Mono\",\"IBM Plex Mono Fallback\"",
+        "label": "IBM Plex Mono"
+      },
+      {
+        "value": "system-ui,-apple-system,\"Segoe UI\",Roboto",
+        "label": "Fonte do sistema"
+      }
+    ],
+    "group": "Tipografia",
+    "css": "--font-body"
+  },
+  {
+    "id": "heading_scale",
+    "type": "number",
+    "label": "Tamanho dos títulos (%)",
+    "default": 100,
+    "min": 80,
+    "max": 130,
+    "step": 5,
+    "group": "Tipografia",
+    "css": "--heading-scale"
+  },
+  {
+    "id": "heading_weight",
+    "type": "select",
+    "label": "Peso dos títulos",
+    "default": 700,
+    "options": [
+      {
+        "value": 500,
+        "label": "Médio"
+      },
+      {
+        "value": 600,
+        "label": "Seminegrito"
+      },
+      {
+        "value": 700,
+        "label": "Negrito"
+      }
+    ],
+    "group": "Tipografia",
+    "display": "buttons",
+    "css": "--heading-weight",
+    "help": "A IBM Plex Sans Condensed só tem o negrito."
+  },
+  {
+    "id": "heading_tracking",
+    "type": "number",
+    "label": "Espaço entre letras dos títulos",
+    "default": 0,
+    "min": -4,
+    "max": 8,
+    "step": 1,
+    "group": "Tipografia",
+    "css": "--heading-tracking"
+  },
+  {
+    "id": "heading_case",
+    "type": "select",
+    "label": "Letras dos títulos",
+    "default": "none",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normais"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "group": "Tipografia",
+    "display": "buttons",
+    "css": "--heading-case"
+  },
+  {
+    "id": "body_size",
+    "type": "number",
+    "label": "Tamanho do texto (px)",
+    "default": 15,
+    "min": 13,
+    "max": 18,
+    "step": 1,
+    "group": "Tipografia",
+    "css": "--body-size"
+  },
+  {
+    "id": "body_leading",
+    "type": "number",
+    "label": "Altura da linha do texto (%)",
+    "default": 150,
+    "min": 130,
+    "max": 180,
+    "step": 5,
+    "group": "Tipografia",
+    "css": "--body-leading"
+  },
+  {
+    "id": "label_case",
+    "type": "select",
+    "label": "Rótulos e sobretítulos",
+    "default": "uppercase",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normais"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "group": "Tipografia",
+    "display": "buttons",
+    "css": "--label-case"
+  },
+  {
+    "id": "page_layout",
+    "type": "select",
+    "label": "Largura da página",
+    "default": "contained",
+    "options": [
+      {
+        "value": "contained",
+        "label": "Contida"
+      },
+      {
+        "value": "full",
+        "label": "Tela cheia"
+      }
+    ],
+    "group": "Layout",
+    "display": "buttons"
+  },
+  {
+    "id": "page_width",
+    "type": "number",
+    "label": "Largura máxima do conteúdo (px)",
+    "default": 1440,
+    "min": 1100,
+    "max": 1800,
+    "step": 20,
+    "group": "Layout",
+    "css": "--page-width"
+  },
+  {
+    "id": "spacing",
+    "type": "select",
+    "label": "Densidade",
+    "default": "1",
+    "options": [
+      {
+        "value": "0.7",
+        "label": "Compacta"
+      },
+      {
+        "value": "1",
+        "label": "Padrão"
+      },
+      {
+        "value": "1.35",
+        "label": "Arejada"
+      }
+    ],
+    "group": "Layout",
+    "display": "buttons",
+    "css": "--space"
+  },
+  {
+    "id": "radius",
+    "type": "number",
+    "label": "Cantos (px)",
+    "default": 2,
+    "min": 0,
+    "max": 16,
+    "step": 1,
+    "group": "Layout",
+    "css": "--radius"
+  },
+  {
+    "id": "motion",
+    "type": "select",
+    "label": "Animações ao rolar a página",
+    "default": "view()",
+    "options": [
+      {
+        "value": "view()",
+        "label": "Ligadas"
+      },
+      {
+        "value": "none",
+        "label": "Desligadas"
+      }
+    ],
+    "group": "Layout",
+    "display": "buttons",
+    "css": "--motion"
+  },
+  {
+    "id": "hero_style",
+    "type": "select",
+    "label": "Banner principal",
+    "default": "side",
+    "options": [
+      {
+        "value": "side",
+        "label": "Banner com destaques ao lado",
+        "image": "/editor/banner-side.svg"
+      },
+      {
+        "value": "wide",
+        "label": "Banner largo com texto",
+        "image": "/editor/banner-wide.svg"
+      },
+      {
+        "value": "search",
+        "label": "Busca em destaque",
+        "image": "/editor/banner-search.svg"
+      }
+    ],
+    "group": "Banner principal e departamentos",
+    "display": "images"
+  },
+  {
+    "id": "categories_style",
+    "type": "select",
+    "label": "Departamentos",
+    "default": "icons",
+    "options": [
+      {
+        "value": "icons",
+        "label": "Ícones em grade",
+        "image": "/editor/departamentos-icons.svg"
+      },
+      {
+        "value": "list",
+        "label": "Lista com subcategorias",
+        "image": "/editor/departamentos-list.svg"
+      },
+      {
+        "value": "cards",
+        "label": "Cartões com foto",
+        "image": "/editor/departamentos-cards.svg"
+      }
+    ],
+    "group": "Banner principal e departamentos",
+    "display": "images"
+  },
+  {
+    "id": "card_style",
+    "type": "select",
+    "label": "Estilo",
+    "default": "spec",
+    "options": [
+      {
+        "value": "spec",
+        "label": "Ficha: código, estoque e quantidade",
+        "image": "/editor/card-spec.svg"
+      },
+      {
+        "value": "showcase",
+        "label": "Vitrine: foto grande e botão",
+        "image": "/editor/card-showcase.svg"
+      },
+      {
+        "value": "minimal",
+        "label": "Simples: foto, nome e preço",
+        "image": "/editor/card-minimal.svg"
+      }
+    ],
+    "group": "Card de produto",
+    "display": "images"
+  },
+  {
+    "id": "card_buy",
+    "type": "select",
+    "label": "Compra no card",
+    "default": "stepper",
+    "options": [
+      {
+        "value": "stepper",
+        "label": "Quantidade e botão"
+      },
+      {
+        "value": "quick",
+        "label": "Compra rápida"
+      },
+      {
+        "value": "none",
+        "label": "Sem compra no card"
+      }
+    ],
+    "group": "Card de produto",
+    "help": "Vale para produtos sem variação. Os outros levam à página do produto."
+  },
+  {
+    "id": "card_add_label",
+    "type": "text",
+    "label": "Texto do botão",
+    "group": "Card de produto",
+    "default": "Adicionar",
+    "visible_if": {
+      "card_buy": "stepper"
+    }
+  },
+  {
+    "id": "card_ratio",
+    "type": "select",
+    "label": "Formato da foto",
+    "default": "1 / 1",
+    "options": [
+      {
+        "value": "1 / 1",
+        "label": "Quadrada"
+      },
+      {
+        "value": "4 / 5",
+        "label": "Retrato"
+      },
+      {
+        "value": "4 / 3",
+        "label": "Paisagem"
+      }
+    ],
+    "group": "Card de produto",
+    "display": "buttons",
+    "css": "--card-ratio"
+  },
+  {
+    "id": "card_fit",
+    "type": "select",
+    "label": "Ajuste da foto",
+    "default": "contain",
+    "options": [
+      {
+        "value": "contain",
+        "label": "Inteira"
+      },
+      {
+        "value": "cover",
+        "label": "Preenchendo"
+      }
+    ],
+    "group": "Card de produto",
+    "display": "buttons",
+    "css": "--card-fit"
+  },
+  {
+    "id": "card_hover",
+    "type": "boolean",
+    "label": "Segunda foto ao passar o mouse",
+    "default": true,
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_code",
+    "type": "boolean",
+    "label": "Código do produto",
+    "default": true,
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_stock",
+    "type": "boolean",
+    "label": "Disponibilidade",
+    "default": true,
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_brand",
+    "type": "boolean",
+    "label": "Marca",
+    "default": false,
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_pix",
+    "type": "boolean",
+    "label": "Preço no Pix",
+    "default": true,
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_installments",
+    "type": "boolean",
+    "label": "Parcelas",
+    "default": true,
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_discount",
+    "type": "select",
+    "label": "Selo de desconto",
+    "default": "inline-flex",
+    "options": [
+      {
+        "value": "inline-flex",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "group": "Card de produto",
+    "display": "buttons",
+    "css": "--card-discount"
+  },
+  {
+    "id": "card_flags",
+    "type": "select",
+    "label": "Etiquetas do produto",
+    "default": "flex",
+    "options": [
+      {
+        "value": "flex",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "group": "Card de produto",
+    "display": "buttons",
+    "css": "--card-flags"
+  },
+  {
+    "id": "card_rating",
+    "type": "select",
+    "label": "Nota das avaliações",
+    "default": "inline-flex",
+    "options": [
+      {
+        "value": "inline-flex",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "group": "Card de produto",
+    "display": "buttons",
+    "css": "--card-rating"
+  },
+  {
+    "id": "product_layout",
+    "type": "select",
+    "label": "Layout",
+    "default": "three",
+    "options": [
+      {
+        "value": "three",
+        "label": "Três colunas: fotos, compra e garantias",
+        "image": "/editor/produto-three.svg"
+      },
+      {
+        "value": "two",
+        "label": "Duas colunas: fotos e compra",
+        "image": "/editor/produto-two.svg"
+      },
+      {
+        "value": "tech",
+        "label": "Técnico: especificações ao lado das fotos",
+        "image": "/editor/produto-tech.svg"
+      }
+    ],
+    "group": "Página de produto",
+    "display": "images"
+  },
+  {
+    "id": "product_gallery",
+    "type": "select",
+    "label": "Fotos",
+    "default": "side",
+    "options": [
+      {
+        "value": "side",
+        "label": "Miniaturas ao lado"
+      },
+      {
+        "value": "bottom",
+        "label": "Miniaturas embaixo"
+      },
+      {
+        "value": "grid",
+        "label": "Grade"
+      }
+    ],
+    "group": "Página de produto",
+    "display": "buttons"
+  },
+  {
+    "id": "product_info",
+    "type": "select",
+    "label": "Descrição e entrega",
+    "default": "tabs",
+    "options": [
+      {
+        "value": "tabs",
+        "label": "Abas"
+      },
+      {
+        "value": "accordion",
+        "label": "Sanfona"
+      },
+      {
+        "value": "open",
+        "label": "Abertas, em blocos"
+      }
+    ],
+    "group": "Página de produto",
+    "display": "buttons"
+  },
+  {
+    "id": "product_buy_bar",
+    "type": "boolean",
+    "label": "Barra de compra fixa ao rolar",
+    "default": true,
+    "group": "Página de produto"
+  },
+  {
+    "id": "listing_filters",
+    "type": "select",
+    "label": "Filtros",
+    "default": "sidebar",
+    "options": [
+      {
+        "value": "sidebar",
+        "label": "Na lateral"
+      },
+      {
+        "value": "top",
+        "label": "Numa barra no topo"
+      },
+      {
+        "value": "drawer",
+        "label": "Num painel"
+      },
+      {
+        "value": "hidden",
+        "label": "Sem filtros"
+      }
+    ],
+    "group": "Vitrine e busca"
+  },
+  {
+    "id": "cart_layout",
+    "type": "select",
+    "label": "Formato",
+    "default": "drawer",
+    "options": [
+      {
+        "value": "drawer",
+        "label": "Gaveta lateral"
+      },
+      {
+        "value": "modal",
+        "label": "Janela no centro"
+      },
+      {
+        "value": "dropdown",
+        "label": "Sob o ícone"
+      }
+    ],
+    "group": "Carrinho",
+    "display": "buttons"
+  },
+  {
+    "id": "cart_item_savings",
+    "type": "boolean",
+    "label": "Mostrar quanto cada produto ficou mais barato",
+    "default": true,
+    "group": "Carrinho"
+  },
+  {
+    "id": "cart_savings",
+    "type": "boolean",
+    "label": "Mostrar o total economizado",
+    "default": true,
+    "group": "Carrinho"
+  },
+  {
+    "id": "cart_empty_text",
+    "type": "richtext",
+    "label": "Texto do carrinho vazio",
+    "group": "Carrinho",
+    "default": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Busque pelo nome, pela marca ou pelo código do produto, ou navegue pelos departamentos."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cart_empty_button",
+    "type": "text",
+    "label": "Botão do carrinho vazio",
+    "group": "Carrinho",
+    "default": "Continuar comprando"
+  },
+  {
+    "id": "cart_empty_link",
+    "type": "url",
+    "label": "Link do botão",
+    "group": "Carrinho",
+    "default": "/"
+  },
+  {
+    "id": "lp_style",
+    "type": "select",
+    "label": "Estilo das seções",
+    "default": "framed",
+    "options": [
+      {
+        "value": "framed",
+        "label": "Em quadros, com régua no título",
+        "image": "/editor/lp-framed.svg"
+      },
+      {
+        "value": "open",
+        "label": "Abertas, com mais respiro",
+        "image": "/editor/lp-open.svg"
+      },
+      {
+        "value": "striped",
+        "label": "Em faixas alternadas",
+        "image": "/editor/lp-striped.svg"
+      }
+    ],
+    "group": "Landing page",
+    "display": "images"
+  },
+  {
+    "id": "lp_offer",
+    "type": "select",
+    "label": "Bloco de compra",
+    "default": "split",
+    "options": [
+      {
+        "value": "split",
+        "label": "Fotos ao lado"
+      },
+      {
+        "value": "boxed",
+        "label": "Compra numa caixa fixa"
+      },
+      {
+        "value": "stacked",
+        "label": "Fotos em cima"
+      }
+    ],
+    "group": "Landing page",
+    "display": "buttons"
+  },
+  {
+    "id": "lp_countdown",
+    "type": "select",
+    "label": "Contagem regressiva",
+    "default": "bar",
+    "options": [
+      {
+        "value": "bar",
+        "label": "Faixa"
+      },
+      {
+        "value": "blocks",
+        "label": "Blocos grandes"
+      },
+      {
+        "value": "inline",
+        "label": "Linha discreta"
+      }
+    ],
+    "group": "Landing page",
+    "display": "buttons"
+  },
+  {
+    "id": "lp_guarantees",
+    "type": "select",
+    "label": "Garantias",
+    "default": "cards",
+    "options": [
+      {
+        "value": "cards",
+        "label": "Cartões"
+      },
+      {
+        "value": "row",
+        "label": "Linha com ícones"
+      },
+      {
+        "value": "seal",
+        "label": "Selo grande"
+      }
+    ],
+    "group": "Landing page",
+    "display": "buttons"
+  },
+  {
+    "id": "lp_reviews",
+    "type": "select",
+    "label": "Avaliações",
+    "default": "grid",
+    "options": [
+      {
+        "value": "grid",
+        "label": "Em grade"
+      },
+      {
+        "value": "list",
+        "label": "Em lista"
+      }
+    ],
+    "group": "Landing page",
+    "display": "buttons"
+  },
+  {
+    "id": "lp_bar",
+    "type": "select",
+    "label": "Barra de compra fixa",
+    "default": "bottom",
+    "options": [
+      {
+        "value": "bottom",
+        "label": "Embaixo"
+      },
+      {
+        "value": "top",
+        "label": "No topo"
+      }
+    ],
+    "group": "Landing page",
+    "display": "buttons"
+  },
+  {
+    "id": "lp_button",
+    "type": "color",
+    "label": "Fundo do botão de compra",
+    "group": "Landing page",
+    "default": "#FFC20E",
+    "css": "--c-lp-button"
+  },
+  {
+    "id": "lp_button_text",
+    "type": "color",
+    "label": "Texto do botão de compra",
+    "group": "Landing page",
+    "default": "#161616",
+    "css": "--c-lp-button-text"
+  }
+]

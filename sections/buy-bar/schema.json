@@ -1,0 +1,36 @@
+{
+  "name": "Barra de compra fixa",
+  "icon": "card",
+  "pages": [
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "text",
+      "type": "text",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "help": "Vazio, vale o nome do produto."
+    },
+    {
+      "id": "button",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Conteúdo",
+      "default": "Comprar agora"
+    },
+    {
+      "id": "installments",
+      "type": "boolean",
+      "label": "Parcelas",
+      "default": true
+    },
+    {
+      "id": "pix",
+      "type": "boolean",
+      "label": "Preço no Pix",
+      "default": true
+    }
+  ]
+}

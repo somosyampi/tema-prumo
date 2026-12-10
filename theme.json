@@ -1,0 +1,96 @@
+{
+  "name": "Prumo",
+  "version": "1.0.0",
+  "model": 2,
+  "hosts": {
+    "frame": [
+      "https://www.youtube-nocookie.com"
+    ],
+    "img": [
+      "https://i.ytimg.com"
+    ]
+  },
+  "catalog": {
+    "description": "Para catálogos grandes e técnicos: ferramentas, construção, elétrica, autopeças e atacado. Busca em destaque, mega menu de departamentos, card com código, estoque e quantidade, tabela de preço por quantidade, ficha técnica e landing pages com comparativo.",
+    "highlights": [
+      "Para ferramentas, construção, elétrica, autopeças, utilidades e atacado",
+      "Cabeçalho em três andares, com busca grande e mega menu de departamentos",
+      "Card com código, disponibilidade, Pix, parcelas e quantidade com botão",
+      "Tabela de preço por quantidade, variações e ficha técnica no produto",
+      "Ofertas do dia com contagem, vitrine com abas e ranking de mais vendidos",
+      "Landing pages com comparativo, ficha rápida e confiança para empresas",
+      "Presets Obra, Aço e Oficina, cada um com seus estilos e fontes",
+      "Vitrine em grade ou lista, com filtros na lateral, no topo ou num painel"
+    ],
+    "segments": [
+      "casa-e-decoracao",
+      "eletronicos",
+      "departamentos"
+    ],
+    "features": [
+      "mega-menu",
+      "contagem-regressiva",
+      "comparativo",
+      "vitrine-com-abas",
+      "ranking",
+      "especificacoes-tecnicas",
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos"
+    ],
+    "changes": [
+      "Primeira versão do tema, para catálogos grandes e técnicos, com busca em destaque, mega menu, preço por quantidade, ficha técnica e landing pages."
+    ],
+    "demo": "https://tema-prumo.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com o cabeçalho de três andares, o banner com destaques e os benefícios"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, com a busca sempre à mostra"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Produto em três colunas no computador, com a tabela de preço por quantidade e as garantias ao lado"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria no computador, com filtros na lateral e cards com código, disponibilidade e quantidade"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria no celular, com a troca entre grade e lista"
+      },
+      {
+        "src": "catalogo/landing-computador.webp",
+        "alt": "Landing page no computador, com a contagem regressiva e o bloco de compra com preço por quantidade"
+      },
+      {
+        "src": "catalogo/landing-celular.webp",
+        "alt": "Landing page no celular"
+      }
+    ]
+  }
+}

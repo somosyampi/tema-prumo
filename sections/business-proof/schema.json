@@ -1,0 +1,154 @@
+{
+  "name": "Confiança para empresas",
+  "icon": "badge-check",
+  "pages": [
+    "landing",
+    "product",
+    "home",
+    "page"
+  ],
+  "manual": "Os números desta seção são escritos por você, e não contados pela loja. Use números verdadeiros: informação falsa pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Compra segura para a sua empresa"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Quem compra aqui sabe com quem está comprando"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Os dados da loja ficam à mostra, a nota fiscal sai em todas as compras e o atendimento responde antes e depois da venda."
+    },
+    {
+      "id": "checks",
+      "type": "list",
+      "label": "Garantias",
+      "max": 6,
+      "fields": [
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "text": "Nota fiscal para pessoa física e empresa"
+        },
+        {
+          "text": "Pagamento protegido no checkout"
+        },
+        {
+          "text": "Atendimento antes e depois da compra"
+        }
+      ]
+    },
+    {
+      "id": "stats",
+      "type": "list",
+      "label": "Números da loja",
+      "max": 4,
+      "help": "Só números verdadeiros, como anos de mercado ou pedidos entregues.",
+      "fields": [
+        {
+          "id": "value",
+          "type": "text",
+          "label": "Número",
+          "placeholder": "15 anos"
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto",
+          "placeholder": "de mercado"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "type": "boolean",
+      "label": "Dados da empresa",
+      "default": true,
+      "help": "Razão social, CNPJ, endereço e contatos, do cadastro da loja."
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "surface",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

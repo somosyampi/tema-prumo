@@ -1,0 +1,208 @@
+{
+  "name": "Ofertas do dia",
+  "icon": "clock",
+  "pages": [
+    "home",
+    "page",
+    "listing"
+  ],
+  "manual": "O prazo desta contagem é definido por você, e não pela loja. Use um prazo verdadeiro: prazo falso pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Só hoje"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Ofertas do dia"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Preços válidos até o fim da contagem ou enquanto durar o estoque."
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção das ofertas",
+      "products": 12
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Conteúdo",
+      "default": "Ver todas as ofertas"
+    },
+    {
+      "id": "mode",
+      "type": "select",
+      "label": "A contagem termina",
+      "default": "daily",
+      "options": [
+        {
+          "value": "daily",
+          "label": "Todo dia às 23:59"
+        },
+        {
+          "value": "date",
+          "label": "Numa data"
+        }
+      ],
+      "group": "Contagem",
+      "display": "buttons"
+    },
+    {
+      "id": "ends_at",
+      "type": "datetime",
+      "label": "Data e hora do fim",
+      "group": "Contagem",
+      "visible_if": {
+        "mode": "date"
+      }
+    },
+    {
+      "id": "timer_title",
+      "type": "text",
+      "label": "Texto da contagem",
+      "group": "Contagem",
+      "default": "Termina em"
+    },
+    {
+      "id": "ended",
+      "type": "select",
+      "label": "Depois do fim",
+      "default": "hide",
+      "options": [
+        {
+          "value": "hide",
+          "label": "A contagem some"
+        },
+        {
+          "value": "text",
+          "label": "Mostra um aviso"
+        }
+      ],
+      "group": "Contagem",
+      "display": "buttons",
+      "visible_if": {
+        "mode": "date"
+      }
+    },
+    {
+      "id": "ended_text",
+      "type": "text",
+      "label": "Aviso",
+      "group": "Contagem",
+      "default": "Ofertas encerradas",
+      "visible_if": {
+        "mode": "date",
+        "ended": "text"
+      }
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "default": "panel",
+      "options": [
+        {
+          "value": "panel",
+          "label": "Contagem ao lado"
+        },
+        {
+          "value": "top",
+          "label": "Contagem em cima"
+        }
+      ],
+      "group": "Layout",
+      "display": "buttons"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "default": 4,
+      "min": 3,
+      "max": 6,
+      "step": 1,
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "surface",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

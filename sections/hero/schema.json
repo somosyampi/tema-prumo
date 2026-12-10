@@ -1,0 +1,335 @@
+{
+  "name": "Banner principal",
+  "icon": "principal-banner",
+  "pages": [
+    "home"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banners",
+      "group": "Imagens",
+      "max": 3,
+      "help": "No estilo com destaques, o primeiro é o principal e os outros dois vão ao lado. No banner largo, o texto da seção vai por cima da foto: apague o título se a arte já tiver texto."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Ferramentas, elétrica, hidráulica e construção"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Tudo para a obra, do parafuso à ferramenta"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Compre por unidade ou em quantidade, com preço de cada faixa à mostra e atendimento de quem entende."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "Ver departamentos"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões",
+      "help": "Vazio, leva ao primeiro departamento."
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do segundo botão",
+      "group": "Botões",
+      "default": "Falar com um vendedor"
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do segundo botão",
+      "group": "Botões",
+      "help": "Vazio, leva ao WhatsApp da loja, quando houver."
+    },
+    {
+      "id": "search_title",
+      "type": "text",
+      "label": "Título da busca",
+      "group": "Busca em destaque",
+      "default": "O que você precisa hoje?",
+      "help": "No estilo de busca em destaque."
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo",
+      "group": "Busca em destaque",
+      "default": "Busque por produto, marca ou código"
+    },
+    {
+      "id": "tiles",
+      "type": "list",
+      "label": "Destaques ao lado",
+      "group": "Destaques ao lado",
+      "max": 2,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Pedido / Caixa",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca e devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "invoice",
+              "label": "Nota fiscal",
+              "image": "/icons/invoice.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "headset",
+              "label": "Atendimento",
+              "image": "/icons/headset.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Conversa / WhatsApp",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "building",
+              "label": "Empresa / CNPJ",
+              "image": "/icons/building.svg"
+            },
+            {
+              "value": "factory",
+              "label": "Indústria",
+              "image": "/icons/factory.svg"
+            },
+            {
+              "value": "stack",
+              "label": "Compra em volume",
+              "image": "/icons/stack.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "calendar",
+              "label": "Agenda",
+              "image": "/icons/calendar.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Qualidade",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "star",
+              "label": "Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "check",
+              "label": "Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "doc",
+              "label": "Ficha técnica",
+              "image": "/icons/doc.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "wrench",
+              "label": "Assistência técnica",
+              "image": "/icons/wrench.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medida",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "info",
+              "label": "Informação",
+              "image": "/icons/info.svg"
+            }
+          ],
+          "display": "images",
+          "default": "tag"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem"
+        },
+        {
+          "id": "eyebrow",
+          "type": "text",
+          "label": "Sobretítulo"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [
+        {
+          "icon": "percent",
+          "eyebrow": "Ofertas",
+          "title": "Preços baixos em todos os departamentos"
+        },
+        {
+          "icon": "building",
+          "eyebrow": "Para empresas",
+          "title": "Compra com CNPJ e atendimento dedicado"
+        }
+      ]
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "default": "m",
+      "options": [
+        {
+          "value": "s",
+          "label": "Baixa"
+        },
+        {
+          "value": "m",
+          "label": "Média"
+        },
+        {
+          "value": "l",
+          "label": "Alta"
+        }
+      ],
+      "group": "Layout",
+      "display": "buttons"
+    },
+    {
+      "id": "overlay",
+      "type": "number",
+      "label": "Escurecer a foto (%)",
+      "default": 45,
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "group": "Layout",
+      "help": "No banner largo, para o texto ler bem sobre a foto."
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "contrast",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "name": "Departamentos",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "page",
+    "listing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Compre por departamento"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Departamentos",
+      "max": 16,
+      "help": "Vazio, entram os departamentos principais da loja, com o ícone sugerido pelo nome.",
+      "fields": [
+        {
+          "id": "category",
+          "type": "category",
+          "label": "Categoria"
+        },
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "auto",
+              "label": "Automático, pelo nome",
+              "image": "/icons/grid.svg"
+            },
+            {
+              "value": "drill",
+              "label": "Ferramentas elétricas",
+              "image": "/icons/drill.svg"
+            },
+            {
+              "value": "wrench",
+              "label": "Ferramentas",
+              "image": "/icons/wrench.svg"
+            },
+            {
+              "value": "hammer",
+              "label": "Ferramentas manuais",
+              "image": "/icons/hammer.svg"
+            },
+            {
+              "value": "bolt",
+              "label": "Elétrica",
+              "image": "/icons/bolt.svg"
+            },
+            {
+              "value": "plug",
+              "label": "Tomadas e plugues",
+              "image": "/icons/plug.svg"
+            },
+            {
+              "value": "bulb",
+              "label": "Iluminação",
+              "image": "/icons/bulb.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Hidráulica",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "roller",
+              "label": "Pintura",
+              "image": "/icons/roller.svg"
+            },
+            {
+              "value": "helmet",
+              "label": "Segurança / EPI",
+              "image": "/icons/helmet.svg"
+            },
+            {
+              "value": "brick",
+              "label": "Construção",
+              "image": "/icons/brick.svg"
+            },
+            {
+              "value": "nut",
+              "label": "Fixação",
+              "image": "/icons/nut.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medição",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "gear",
+              "label": "Máquinas e peças",
+              "image": "/icons/gear.svg"
+            },
+            {
+              "value": "car",
+              "label": "Automotivo",
+              "image": "/icons/car.svg"
+            },
+            {
+              "value": "home",
+              "label": "Casa e utilidades",
+              "image": "/icons/home.svg"
+            },
+            {
+              "value": "chip",
+              "label": "Eletrônicos",
+              "image": "/icons/chip.svg"
+            },
+            {
+              "value": "snow",
+              "label": "Climatização",
+              "image": "/icons/snow.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Jardim",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagens",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "stack",
+              "label": "Atacado",
+              "image": "/icons/stack.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Ofertas",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preços",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "factory",
+              "label": "Indústria",
+              "image": "/icons/factory.svg"
+            },
+            {
+              "value": "grid",
+              "label": "Outros",
+              "image": "/icons/grid.svg"
+            }
+          ],
+          "display": "images",
+          "default": "auto"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Foto",
+          "help": "Usada no estilo de cartões. Vazia, vale a capa da categoria."
+        }
+      ]
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Por linha no computador",
+      "default": 6,
+      "min": 3,
+      "max": 8,
+      "step": 1,
+      "group": "Layout"
+    },
+    {
+      "id": "children",
+      "type": "number",
+      "label": "Subcategorias na lista",
+      "default": 5,
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "group": "Layout",
+      "help": "No estilo de lista com subcategorias."
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Botão para todos os departamentos",
+      "group": "Layout",
+      "default": "Todos os departamentos"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "bg",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

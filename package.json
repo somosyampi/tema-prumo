@@ -1,0 +1,22 @@
+{
+  "name": "tema-prumo",
+  "version": "1.0.0",
+  "description": "O Prumo, tema da vitrine nova da Yampi para catálogos grandes e técnicos.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "storefront-core-build . dist"
+  },
+  "dependencies": {
+    "@yampi/store-components": "github:somosyampi/store-components#v0.5.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "peerDependencies": {
+    "@yampi/storefront-core": "^0.22.0"
+  },
+  "devDependencies": {
+    "@yampi/storefront-core": "github:somosyampi/storefront-core#v0.22.0"
+  }
+}

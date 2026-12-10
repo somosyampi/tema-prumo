@@ -1,0 +1,187 @@
+{
+  "name": "Vitrine",
+  "icon": "collections-grid",
+  "pages": [
+    "listing"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "show_breadcrumbs",
+      "type": "boolean",
+      "label": "Trilha de navegação",
+      "default": true,
+      "group": "Topo"
+    },
+    {
+      "id": "show_count",
+      "type": "boolean",
+      "label": "Quantidade de produtos",
+      "default": true,
+      "group": "Topo"
+    },
+    {
+      "id": "show_subcategories",
+      "type": "boolean",
+      "label": "Atalhos para as subcategorias",
+      "default": true,
+      "group": "Topo"
+    },
+    {
+      "id": "view",
+      "type": "select",
+      "label": "Vista inicial",
+      "default": "grid",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Grade"
+        },
+        {
+          "value": "list",
+          "label": "Lista"
+        }
+      ],
+      "group": "Produtos",
+      "display": "buttons",
+      "help": "O cliente troca entre grade e lista na própria página."
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "default": 4,
+      "min": 3,
+      "max": 6,
+      "step": 1,
+      "group": "Produtos"
+    },
+    {
+      "id": "columns_mobile",
+      "type": "number",
+      "label": "Produtos por linha no celular",
+      "default": 2,
+      "min": 1,
+      "max": 2,
+      "step": 1,
+      "group": "Produtos"
+    },
+    {
+      "id": "filters_open",
+      "type": "select",
+      "label": "Grupos abertos",
+      "default": "all",
+      "options": [
+        {
+          "value": "all",
+          "label": "Todos"
+        },
+        {
+          "value": "3",
+          "label": "Os 3 primeiros"
+        },
+        {
+          "value": "2",
+          "label": "Os 2 primeiros"
+        },
+        {
+          "value": "1",
+          "label": "O primeiro"
+        },
+        {
+          "value": "0",
+          "label": "Nenhum"
+        }
+      ],
+      "group": "Filtros"
+    },
+    {
+      "id": "filters_exclusive",
+      "type": "boolean",
+      "label": "Um grupo aberto por vez",
+      "default": false,
+      "group": "Filtros"
+    },
+    {
+      "id": "filter_brands",
+      "type": "boolean",
+      "label": "Filtro de marca",
+      "default": true,
+      "group": "Filtros"
+    },
+    {
+      "id": "filter_categories",
+      "type": "boolean",
+      "label": "Filtro de categorias",
+      "default": true,
+      "group": "Filtros"
+    },
+    {
+      "id": "sort_best_sellers",
+      "type": "boolean",
+      "label": "Mais vendidos",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "sort_newest",
+      "type": "boolean",
+      "label": "Novidades",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "sort_rating",
+      "type": "boolean",
+      "label": "Melhor avaliação",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "sort_lowest_price",
+      "type": "boolean",
+      "label": "Menor preço",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "sort_highest_price",
+      "type": "boolean",
+      "label": "Maior preço",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "sort_name_asc",
+      "type": "boolean",
+      "label": "De A a Z",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "show_description",
+      "type": "boolean",
+      "label": "Descrição da categoria ou coleção",
+      "default": true,
+      "group": "Descrição"
+    },
+    {
+      "id": "description_position",
+      "type": "select",
+      "label": "Posição da descrição",
+      "default": "bottom",
+      "options": [
+        {
+          "value": "top",
+          "label": "No topo"
+        },
+        {
+          "value": "bottom",
+          "label": "No fim"
+        }
+      ],
+      "group": "Descrição",
+      "display": "buttons"
+    }
+  ]
+}

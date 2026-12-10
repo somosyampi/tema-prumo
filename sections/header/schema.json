@@ -1,0 +1,194 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "service_text",
+      "type": "text",
+      "label": "Recado à esquerda",
+      "group": "Barra de atendimento",
+      "default": "Venda para empresas e para você, com nota fiscal",
+      "help": "Aparece no cabeçalho de três andares."
+    },
+    {
+      "id": "service_link",
+      "type": "url",
+      "label": "Link do recado",
+      "group": "Barra de atendimento"
+    },
+    {
+      "id": "service_phone",
+      "type": "boolean",
+      "label": "Telefone da loja",
+      "default": true,
+      "group": "Barra de atendimento"
+    },
+    {
+      "id": "service_whatsapp",
+      "type": "boolean",
+      "label": "WhatsApp da loja",
+      "default": true,
+      "group": "Barra de atendimento"
+    },
+    {
+      "id": "service_cnpj",
+      "type": "boolean",
+      "label": "CNPJ da loja",
+      "default": true,
+      "group": "Barra de atendimento"
+    },
+    {
+      "id": "service_pages",
+      "type": "boolean",
+      "label": "Páginas de atendimento",
+      "default": true,
+      "group": "Barra de atendimento",
+      "help": "As três primeiras páginas da loja, como Contato e Trocas."
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo",
+      "group": "Busca",
+      "default": "Busque por produto, marca ou código"
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Sugestões enquanto digita",
+      "default": true,
+      "group": "Busca"
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao clicar na busca",
+      "default": true,
+      "group": "Busca"
+    },
+    {
+      "id": "search_terms",
+      "type": "textarea",
+      "label": "Termos sugeridos",
+      "group": "Busca",
+      "help": "Um por linha. Aparecem antes dos mais buscados da loja."
+    },
+    {
+      "id": "search_title",
+      "type": "text",
+      "label": "Título das sugestões",
+      "group": "Busca",
+      "default": "Mais buscados"
+    },
+    {
+      "id": "help",
+      "type": "boolean",
+      "label": "Atalho de atendimento",
+      "default": true,
+      "group": "Atalhos",
+      "help": "Leva ao WhatsApp, ao telefone ou à primeira página de atendimento da loja."
+    },
+    {
+      "id": "help_hint",
+      "type": "text",
+      "label": "Linha de cima",
+      "group": "Atalhos",
+      "default": "Precisa de ajuda?",
+      "visible_if": {
+        "help": true
+      }
+    },
+    {
+      "id": "help_label",
+      "type": "text",
+      "label": "Linha de baixo",
+      "group": "Atalhos",
+      "default": "Fale com a gente",
+      "visible_if": {
+        "help": true
+      }
+    },
+    {
+      "id": "account_link",
+      "type": "url",
+      "label": "Link da conta do cliente",
+      "group": "Atalhos",
+      "help": "Vazio, o atalho da conta não aparece."
+    },
+    {
+      "id": "account_hint",
+      "type": "text",
+      "label": "Linha de cima da conta",
+      "group": "Atalhos",
+      "default": "Entre ou cadastre-se"
+    },
+    {
+      "id": "account_label",
+      "type": "text",
+      "label": "Linha de baixo da conta",
+      "group": "Atalhos",
+      "default": "Minha conta"
+    },
+    {
+      "id": "menu_label",
+      "type": "text",
+      "label": "Botão dos departamentos",
+      "group": "Departamentos",
+      "default": "Todos os departamentos"
+    },
+    {
+      "id": "departments",
+      "type": "number",
+      "label": "Departamentos na barra",
+      "default": 6,
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "group": "Departamentos"
+    },
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções na barra",
+      "default": true,
+      "group": "Departamentos"
+    },
+    {
+      "id": "links",
+      "type": "list",
+      "label": "Links na barra",
+      "group": "Departamentos",
+      "max": 4,
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        },
+        {
+          "id": "highlight",
+          "type": "boolean",
+          "label": "Em destaque",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "pages",
+      "type": "boolean",
+      "label": "Páginas de atendimento no menu do celular",
+      "default": true,
+      "group": "Departamentos"
+    }
+  ]
+}

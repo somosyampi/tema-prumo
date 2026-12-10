@@ -1,0 +1,170 @@
+{
+  "name": "Comparativo",
+  "icon": "grid-2-plus",
+  "pages": [
+    "landing",
+    "product",
+    "home",
+    "page"
+  ],
+  "manual": "As linhas deste comparativo são escritas por você. Compare só o que for verdade e puder ser comprovado: comparação enganosa pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Comparativo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Compare e escolha o modelo certo"
+    },
+    {
+      "id": "mode",
+      "type": "select",
+      "label": "Comparar",
+      "default": "models",
+      "options": [
+        {
+          "value": "models",
+          "label": "Modelos da loja"
+        },
+        {
+          "value": "versus",
+          "label": "Este produto e uma alternativa"
+        }
+      ],
+      "display": "buttons"
+    },
+    {
+      "id": "products",
+      "type": "products",
+      "label": "Outros modelos",
+      "max": 3,
+      "visible_if": {
+        "mode": "models"
+      },
+      "help": "Na landing page e no produto, o produto da página entra primeiro."
+    },
+    {
+      "id": "ours",
+      "type": "text",
+      "label": "Nome da coluna do produto",
+      "group": "Conteúdo",
+      "default": "Este produto",
+      "visible_if": {
+        "mode": "versus"
+      }
+    },
+    {
+      "id": "other",
+      "type": "text",
+      "label": "Nome da outra coluna",
+      "group": "Conteúdo",
+      "default": "Alternativa comum",
+      "visible_if": {
+        "mode": "versus"
+      }
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Linhas",
+      "max": 12,
+      "help": "Valores separados por |, na ordem das colunas. \"sim\" e \"não\" viram ícones.",
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Característica"
+        },
+        {
+          "id": "values",
+          "type": "text",
+          "label": "Valores",
+          "placeholder": "1.200 W | 900 W | 650 W"
+        }
+      ]
+    },
+    {
+      "id": "button",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Conteúdo",
+      "default": "Comprar este",
+      "help": "No produto da página, leva ao bloco de compra."
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "bg",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "name": "Produto",
+  "icon": "shirt",
+  "pages": [
+    "product"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "image_fit",
+      "type": "select",
+      "label": "Ajuste da foto",
+      "default": "contain",
+      "options": [
+        {
+          "value": "contain",
+          "label": "Inteira"
+        },
+        {
+          "value": "cover",
+          "label": "Preenchendo"
+        }
+      ],
+      "group": "Fotos",
+      "display": "buttons"
+    },
+    {
+      "id": "show_breadcrumbs",
+      "type": "boolean",
+      "label": "Trilha de navegação",
+      "default": true,
+      "group": "Informações"
+    },
+    {
+      "id": "show_brand",
+      "type": "boolean",
+      "label": "Marca",
+      "default": true,
+      "group": "Informações"
+    },
+    {
+      "id": "show_ratings",
+      "type": "boolean",
+      "label": "Nota das avaliações",
+      "default": true,
+      "group": "Informações"
+    },
+    {
+      "id": "show_installments",
+      "type": "boolean",
+      "label": "Parcelas",
+      "default": true,
+      "group": "Informações"
+    },
+    {
+      "id": "show_warranty",
+      "type": "boolean",
+      "label": "Garantia",
+      "default": true,
+      "group": "Informações"
+    },
+    {
+      "id": "add_label",
+      "type": "text",
+      "label": "Texto do botão de compra",
+      "group": "Compra",
+      "default": "Adicionar ao carrinho"
+    },
+    {
+      "id": "low_stock",
+      "type": "number",
+      "label": "Aviso de estoque baixo",
+      "default": 10,
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "group": "Compra",
+      "help": "Com até quantas unidades o produto avisa que está acabando; 0 desliga."
+    },
+    {
+      "id": "bar_label",
+      "type": "text",
+      "label": "Botão da barra fixa",
+      "group": "Compra",
+      "default": "Comprar"
+    },
+    {
+      "id": "trust",
+      "type": "list",
+      "label": "Garantias",
+      "group": "Garantias e atendimento",
+      "max": 5,
+      "help": "No layout de três colunas, ficam na coluna da direita; nos outros, logo abaixo do botão.",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Pedido / Caixa",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca e devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "invoice",
+              "label": "Nota fiscal",
+              "image": "/icons/invoice.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "headset",
+              "label": "Atendimento",
+              "image": "/icons/headset.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Conversa / WhatsApp",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "building",
+              "label": "Empresa / CNPJ",
+              "image": "/icons/building.svg"
+            },
+            {
+              "value": "factory",
+              "label": "Indústria",
+              "image": "/icons/factory.svg"
+            },
+            {
+              "value": "stack",
+              "label": "Compra em volume",
+              "image": "/icons/stack.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "calendar",
+              "label": "Agenda",
+              "image": "/icons/calendar.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Qualidade",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "star",
+              "label": "Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "check",
+              "label": "Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "doc",
+              "label": "Ficha técnica",
+              "image": "/icons/doc.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "wrench",
+              "label": "Assistência técnica",
+              "image": "/icons/wrench.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medida",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "info",
+              "label": "Informação",
+              "image": "/icons/info.svg"
+            }
+          ],
+          "display": "images",
+          "default": "check"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "invoice",
+          "title": "Nota fiscal",
+          "text": "Em todas as compras"
+        },
+        {
+          "icon": "lock",
+          "title": "Compra segura",
+          "text": "Pagamento protegido"
+        },
+        {
+          "icon": "return",
+          "title": "Troca e devolução",
+          "text": "Conforme a política da loja"
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "type": "boolean",
+      "label": "Atendimento da loja",
+      "default": true,
+      "group": "Garantias e atendimento",
+      "help": "WhatsApp, telefone e e-mail da loja, quando houver."
+    },
+    {
+      "id": "service_title",
+      "type": "text",
+      "label": "Título do atendimento",
+      "group": "Garantias e atendimento",
+      "default": "Dúvida técnica?"
+    },
+    {
+      "id": "service_text",
+      "type": "text",
+      "label": "Texto do atendimento",
+      "group": "Garantias e atendimento",
+      "default": "Fale com a gente antes de comprar."
+    },
+    {
+      "id": "payments",
+      "type": "boolean",
+      "label": "Formas de pagamento",
+      "default": true,
+      "group": "Garantias e atendimento"
+    },
+    {
+      "id": "show_cashback",
+      "type": "boolean",
+      "label": "Cashback",
+      "default": true,
+      "group": "Ofertas"
+    },
+    {
+      "id": "cashback_format",
+      "type": "select",
+      "label": "Formato do cashback",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Automático"
+        },
+        {
+          "value": "percent",
+          "label": "Percentual"
+        },
+        {
+          "value": "value",
+          "label": "Reais"
+        }
+      ],
+      "group": "Ofertas",
+      "visible_if": {
+        "show_cashback": true
+      }
+    },
+    {
+      "id": "cashback_threshold",
+      "type": "number",
+      "label": "Limite do automático (R$)",
+      "default": 5,
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "group": "Ofertas",
+      "visible_if": {
+        "show_cashback": true,
+        "cashback_format": "auto"
+      }
+    },
+    {
+      "id": "cashback_text",
+      "type": "text",
+      "label": "Texto do cashback",
+      "group": "Ofertas",
+      "default": "Ganhe {cashback} de cashback",
+      "visible_if": {
+        "show_cashback": true
+      }
+    },
+    {
+      "id": "cashback_from",
+      "type": "boolean",
+      "label": "Avisar a partir de que valor vale o cashback",
+      "default": false,
+      "group": "Ofertas",
+      "visible_if": {
+        "show_cashback": true
+      }
+    },
+    {
+      "id": "cashback_from_text",
+      "type": "text",
+      "label": "Texto do aviso",
+      "group": "Ofertas",
+      "default": "Ganhe {percentual} de cashback em compras a partir de {minimo}",
+      "visible_if": {
+        "show_cashback": true,
+        "cashback_from": true
+      }
+    },
+    {
+      "id": "show_tiers",
+      "type": "boolean",
+      "label": "Tabela de preço por quantidade",
+      "default": true,
+      "group": "Ofertas"
+    },
+    {
+      "id": "tiers_title",
+      "type": "text",
+      "label": "Título da tabela",
+      "group": "Ofertas",
+      "default": "Preço por quantidade",
+      "visible_if": {
+        "show_tiers": true
+      }
+    },
+    {
+      "id": "show_spend",
+      "type": "boolean",
+      "label": "Desconto pelo valor da compra",
+      "default": true,
+      "group": "Ofertas"
+    },
+    {
+      "id": "spend_title",
+      "type": "text",
+      "label": "Título do desconto pelo valor",
+      "group": "Ofertas",
+      "default": "Desconto pelo valor da compra",
+      "visible_if": {
+        "show_spend": true
+      }
+    },
+    {
+      "id": "spend_note",
+      "type": "text",
+      "label": "Nota do desconto pelo valor",
+      "group": "Ofertas",
+      "default": "Em produtos participantes",
+      "visible_if": {
+        "show_spend": true
+      }
+    },
+    {
+      "id": "show_kits",
+      "type": "boolean",
+      "label": "Kits",
+      "default": true,
+      "group": "Ofertas"
+    },
+    {
+      "id": "kits_title",
+      "type": "text",
+      "label": "Título dos kits",
+      "group": "Ofertas",
+      "default": "Leve o kit",
+      "visible_if": {
+        "show_kits": true
+      }
+    },
+    {
+      "id": "show_video",
+      "type": "boolean",
+      "label": "Vídeo do produto",
+      "default": true,
+      "group": "Conteúdo"
+    },
+    {
+      "id": "description_title",
+      "type": "text",
+      "label": "Título da descrição",
+      "group": "Conteúdo",
+      "default": "Descrição"
+    },
+    {
+      "id": "show_shipping",
+      "type": "boolean",
+      "label": "Entrega e garantia",
+      "default": true,
+      "group": "Conteúdo"
+    },
+    {
+      "id": "shipping_title",
+      "type": "text",
+      "label": "Título de entrega e garantia",
+      "group": "Conteúdo",
+      "default": "Entrega e garantia"
+    },
+    {
+      "id": "shipping_text",
+      "type": "richtext",
+      "label": "Texto de entrega e garantia",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "O frete e o prazo são calculados no carrinho, com o seu CEP. A garantia segue o fabricante de cada produto e a política de trocas da loja."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

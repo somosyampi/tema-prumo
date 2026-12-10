@@ -1,0 +1,124 @@
+{
+  "name": "Downloads",
+  "icon": "document-lines",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Downloads"
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Manuais, fichas técnicas e certificados."
+    },
+    {
+      "id": "from_product",
+      "type": "boolean",
+      "label": "Arquivos do produto",
+      "default": true,
+      "help": "Os links para PDF, planilha ou desenho que você põe na descrição ou nas especificações do produto."
+    },
+    {
+      "id": "links",
+      "type": "list",
+      "label": "Arquivos para todos os produtos",
+      "max": 6,
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "url",
+          "type": "url",
+          "label": "Link do arquivo"
+        },
+        {
+          "id": "kind",
+          "type": "text",
+          "label": "Tipo",
+          "placeholder": "PDF"
+        }
+      ]
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "default": "left",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "default": "surface",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ]
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "default": "m",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ]
+    }
+  ]
+}

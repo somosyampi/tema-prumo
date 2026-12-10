@@ -1,0 +1,44 @@
+{
+  "sections": [
+    {
+      "id": "banner",
+      "type": "hero"
+    },
+    {
+      "id": "beneficios",
+      "type": "trust-bar"
+    },
+    {
+      "id": "departamentos",
+      "type": "departments"
+    },
+    {
+      "id": "ofertas",
+      "type": "deals"
+    },
+    {
+      "id": "abas",
+      "type": "tabs"
+    },
+    {
+      "id": "quantidade",
+      "type": "bulk"
+    },
+    {
+      "id": "ranking",
+      "type": "ranking"
+    },
+    {
+      "id": "empresas",
+      "type": "business"
+    },
+    {
+      "id": "marcas",
+      "type": "brands"
+    },
+    {
+      "id": "duvidas",
+      "type": "faq"
+    }
+  ]
+}
