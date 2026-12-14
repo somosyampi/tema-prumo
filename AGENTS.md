@@ -1,7 +1,7 @@
 # tema-prumo
 
 O Prumo é o tema da vitrine nova da Yampi para catálogos grandes e técnicos. A plataforma da Yampi monta o modelo de
-cada página com o núcleo (`@yampi/storefront-core`), e o tema só devolve o HTML. O [README](README.md) explica o uso;
+cada página com o núcleo (`@useyampi/storefront-core`), e o tema só devolve o HTML. O [README](README.md) explica o uso;
 este arquivo, como trabalhar no tema.
 
 ## Onde fica cada coisa
@@ -25,9 +25,9 @@ este arquivo, como trabalhar no tema.
 
 1. **O tema só desenha.** Recebe o modelo pronto e devolve HTML; não busca dados nem chama API. Os valores
    de cada loja vêm do editor, pela API, e nunca moram no tema.
-2. **O HTML de cada seção mora na pasta dela.** Do `@yampi/store-components`, use só as peças de comportamento
+2. **O HTML de cada seção mora na pasta dela.** Do `@useyampi/store-components`, use só as peças de comportamento
    (preço, selos, nota, carrinho, compra rápida, variação, filtros, `https`), não seções inteiras.
-3. **Só quatro pacotes:** `react`, `react-dom`, `@yampi/store-components` e `@yampi/storefront-core`, além dos
+3. **Só quatro pacotes:** `react`, `react-dom`, `@useyampi/store-components` e `@useyampi/storefront-core`, além dos
    arquivos do tema. O build roda sem rede, com as versões que a plataforma escolhe, e recusa qualquer outro
    import.
 4. **JavaScript no navegador só onde HTML e CSS não chegam.** Menu, mega menu, filtros e ordenação são popover;

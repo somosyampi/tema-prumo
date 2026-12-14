@@ -1,6 +1,6 @@
 {
   "name": "Prumo",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "model": 2,
   "hosts": {
     "frame": [
@@ -55,7 +55,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Produtos e coleções com o endereço \"categoria\", \"colecao\" ou \"promocao\" voltam a ter o link certo"
+      "Ajustes internos, sem mudança na loja."
     ],
     "demo": "https://tema-prumo.yampi-store.com",
     "images": [

@@ -1,4 +1,4 @@
-import type { Banner } from '@yampi/store-components/lib/home'
+import type { Banner } from '@useyampi/store-components/lib/home'
 import { Actions, Art, Block, exampleBanner, isFirst, Rich, type Props } from '../../src/shared'
 
 export default function ImageText({ id, settings, store, model, preview }: Props) {

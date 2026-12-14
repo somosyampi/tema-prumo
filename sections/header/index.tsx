@@ -1,5 +1,5 @@
-import { CartButton } from '@yampi/store-components/cart'
-import { SearchBox } from '@yampi/store-components/search'
+import { CartButton } from '@useyampi/store-components/cart'
+import { SearchBox } from '@useyampi/store-components/search'
 import { contacts, departmentIcon, Icon, route, type Props, type Settings } from '../../src/shared'
 import Image from '../../src/shims/image'
 import Link from '../../src/shims/link'

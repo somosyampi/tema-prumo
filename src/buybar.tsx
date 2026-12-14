@@ -1,7 +1,7 @@
-import { OFFER_ID } from '@yampi/store-components/lib/landing'
-import { brl } from '@yampi/store-components/lib/format'
-import { Price } from '@yampi/store-components/price'
-import type { ProductPage } from '@yampi/storefront-core/model'
+import { OFFER_ID } from '@useyampi/store-components/lib/landing'
+import { brl } from '@useyampi/store-components/lib/format'
+import { Price } from '@useyampi/store-components/price'
+import type { ProductPage } from '@useyampi/storefront-core/model'
 import Image from './shims/image'
 
 type Props = { product: ProductPage; text?: string; button: string; installments?: boolean; pix?: boolean; position?: string }

@@ -1,4 +1,4 @@
-import { Payments } from '@yampi/store-components/payments'
+import { Payments } from '@useyampi/store-components/payments'
 import { contacts, Icon, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 import Link from '../../src/shims/link'

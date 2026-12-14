@@ -1,6 +1,6 @@
-import { plural } from '@yampi/store-components/lib/labels'
-import { skuPrices, unitsLeft } from '@yampi/store-components/lib/sku'
-import { Price } from '@yampi/store-components/price'
+import { plural } from '@useyampi/store-components/lib/labels'
+import { skuPrices, unitsLeft } from '@useyampi/store-components/lib/sku'
+import { Price } from '@useyampi/store-components/price'
 import { Block, Hint, Intro, type Props } from '../../src/shared'
 
 export default function ProductVariants({ settings, model, preview }: Props) {
