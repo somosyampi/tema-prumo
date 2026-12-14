@@ -1,5 +1,5 @@
-import { LandingCountdown } from '@yampi/store-components/landing-countdown'
-import type { CollectionValue } from '@yampi/storefront-core/model'
+import { LandingCountdown } from '@useyampi/store-components/landing-countdown'
+import type { CollectionValue } from '@useyampi/storefront-core/model'
 import { ExampleProducts, Products } from '../../src/card'
 import { Block, Hint, Icon, More, type Props } from '../../src/shared'
 

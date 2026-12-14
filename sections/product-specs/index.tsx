@@ -1,4 +1,4 @@
-import { Specs } from '@yampi/store-components/specs'
+import { Specs } from '@useyampi/store-components/specs'
 import { Block, Hint, Intro, type Props } from '../../src/shared'
 
 export default function ProductSpecs({ settings, model, preview }: Props) {

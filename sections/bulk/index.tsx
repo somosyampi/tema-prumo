@@ -1,4 +1,4 @@
-import type { CollectionValue } from '@yampi/storefront-core/model'
+import type { CollectionValue } from '@useyampi/storefront-core/model'
 import { Products } from '../../src/card'
 import { Block, route, type Props, type Settings } from '../../src/shared'
 import Link from '../../src/shims/link'

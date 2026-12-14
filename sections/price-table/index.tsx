@@ -1,6 +1,6 @@
-import { brl } from '@yampi/store-components/lib/format'
-import { OFFER_ID } from '@yampi/store-components/lib/landing'
-import { tierOffer } from '@yampi/store-components/lib/offers'
+import { brl } from '@useyampi/store-components/lib/format'
+import { OFFER_ID } from '@useyampi/store-components/lib/landing'
+import { tierOffer } from '@useyampi/store-components/lib/offers'
 import { Block, Hint, Intro, type Props } from '../../src/shared'
 
 export default function PriceTable({ settings, model, preview }: Props) {

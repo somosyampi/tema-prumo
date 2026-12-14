@@ -1,4 +1,4 @@
-import { plain } from '@yampi/store-components/lib/format'
+import { plain } from '@useyampi/store-components/lib/format'
 import { Block, Hint, Icon, Intro, route, type Props, type Settings } from '../../src/shared'
 
 const FILE = /\.(pdf|dwg|dxf|xlsx?|docx?|zip|stp|step)(?:[?#]|$)/i

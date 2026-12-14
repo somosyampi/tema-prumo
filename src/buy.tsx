@@ -1,6 +1,6 @@
 'use client'
 
-import { useCart } from '@yampi/store-components/cart'
+import { useCart } from '@useyampi/store-components/cart'
 import { useState } from 'react'
 
 // Só o id, o nome e o texto: o que a ilha recebe vai inteiro para o navegador, em cada card.
